@@ -1,0 +1,20 @@
+Origin: VCamOBS Repo
+Label: VCamOBS
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64e iphoneos-arm64
+Components: main
+Description: VCamDaemon APT Repository for Dopamine RootHide
+MD5Sum:
+ 2f6e6be5ebf94d90c690e99b58431a38 601 Packages
+ ea0da33bbc6d429dc912effa870ffc47 424 Packages.gz
+ 0028195ca91f8d178fc1a7a1a03e0a10 464 Packages.bz2
+SHA1:
+ 0a43e1d53ee6cd1d80af95f6ea44b8835bd18942 601 Packages
+ 9d83ceab1c4c355454f681c011c429996d4795a4 424 Packages.gz
+ 25ca35d14317b80c177eaf539385d8c2193ddd23 464 Packages.bz2
+SHA256:
+ 5a5c4a7b9ad60cd34ae83d67ca0fd0f391fcae6c252915406d77f3d67b2003b4 601 Packages
+ 9e22c96f54ac69f6e60bb2d0ed801146e88784cea8fbf15faecdcce8f3cca6fc 424 Packages.gz
+ 12d850f80e0f769aaf7ebdf5e5862dfc89c8d6b1729922ca82ca801846c87437 464 Packages.bz2

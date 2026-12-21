@@ -1,0 +1,16 @@
+Package: com.ritmada.vcamdaemon
+Name: VCamDaemon
+Description: System camera daemon hook (cameracaptured/mediaserverd) reading shared OBS frames from VCamBridge
+Maintainer: Ritmada
+Author: Ritmada
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000) | org.coolstar.ellekit, com.roothide.patcher
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 372
+Filename: ./debs/com.ritmada.vcamdaemon_1.0.0_iphoneos-arm64e.deb
+Size: 23742
+MD5sum: 59ecf636051b76421bf82121544d9389
+SHA1: 2aa54ac74e59fdc0e8390437d662251cf678c0b2
+SHA256: ad3928425d60ea45c09b95daf1f9def5308566c62b6af6c6aad67280c6f044c3
+
